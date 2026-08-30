@@ -1,0 +1,14 @@
+*.hex
+*.elf
+*.bin
+*.o
+*.a
+*.d
+.pio/
+.pioenvs/
+.piolibdeps/
+.clangd/
+build/
+Output/
+.DS_Store
+Thumbs.db
