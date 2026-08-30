@@ -11,8 +11,8 @@ const char* ssid = "Warade";
 const char* password = "Pass@123";
 
 // Telegram Bot Credentials
-String BOTtoken = "7759630683:AAEksUStWBrNHLNW_Uesre11GBaiGPXMEGU";
-String CHAT_IDS[] = {"741283985", "6479231464"}; // Multiple chat IDs supported
+String BOTtoken = "";
+String CHAT_IDS[] = {"", ""}; // Multiple chat IDs supported
 const int MAX_CHAT_IDS = sizeof(CHAT_IDS) / sizeof(CHAT_IDS[0]);
 
 bool sendPhoto = false;
