@@ -12,7 +12,7 @@ const char* ssid = "A";
 const char* password = "Pass@123";
 
 // Telegram Bot Token
-String BOTtoken = "7759630683:AAEksUStWBrNHLNW_Uesre11GBaiGPXMEGU";  // Replace with your Bot Token
+String BOTtoken = "";  // Replace with your Bot Token
 
 // Maximum number of chat IDs
 const int MAX_CHAT_IDS = 5;
